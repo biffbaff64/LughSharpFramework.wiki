@@ -1,1 +1,26 @@
-Welcome to the LughSharpFramework wiki!
+# Welcome to the LughSharpFramework Wiki
+
+An open-source, lightweight C# game development framework designed for rapid prototyping and modular game architecture. 
+
+Whether you are a beginner building your first scene or an experienced developer looking at the core systems, this documentation covers everything you need.
+
+## 🚀 Getting Started
+
+If you are new here, we recommend following these steps in order:
+1. **[[Prerequisites]]**: Install required dependencies, compilers, or SDKs.
+2. **[[Installation]]**: Add the framework to your project environment.
+3. **[[Your First Game]]**: A step-by-step tutorial to render a window and move a sprite.
+
+## 🧠 Core Architecture
+
+Understand how the engine handles data and execution loops:
+* **[[The Game Loop]]**: Initialization, updates, fixed time-steps, and rendering phases.
+* **[[Entity Component System]]**: How entities, components, and systems interact.
+* **[[Scene Management]]**: Loading, unloading, and transitioning between game states.
+
+## 🛠 Features & Modules
+
+* **[[Input Handling]]**: Keyboard, mouse, and controller mapping.
+* **[[Rendering & Graphics]]**: Working with textures, shaders, and cameras.
+* **[[Audio System]]**: Managing sound effects, ambient tracks, and mixers.
+* **[[Physics & Collision]]**: Setting up rigid bodies, triggers, and layers.
