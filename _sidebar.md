@@ -1,30 +1,24 @@
-### 🚀 Getting Started
-* [[Installation]]
-* [[Your First Game]]
-* [[Configuration Settings]]
+## 🚀 Getting Started
 
-### 🧠 Architecture
-* [[The Game Loop]]
-* [[Entity Component System]]
-* [[Scene Management]]
+1. **[[Setting Up A Project]]**
+3. **[[A Simple Game]]**
+3. **[[Extending The Simple Game]]**
+4. **[[Tutorials]]**
 
-### 🛠 Core Modules
-* [[Asset Management]]:
-* [[Audio]]:
-* [[Collections]]:
-* [[Configuration]]:
-* [[Entities]]:
-* [[Graphics]]:
-* [[Input Handling]]:
-* [[File I/O]]:
-* [[Maps & TiledMap Support]]:
-* [[Maths]]:
-* [[Networking]]:
-* [[Scene2D Scene Graph]]:
-* [[Utils]]:
-* [[Miscellaneous]]:
+## 🧠 Developers Guide
 
-### 📚 Resources
-* [[API Reference]]
-* [[Code Examples]]
-* [[Troubleshooting]]
+* **[[The Application Framework]]**
+* **[[Asset Management]]**:
+* **[[Audio]]**:
+* **[[Collections]]**:
+* **[[Configuration]]**:
+* **[[Entities]]**:
+* **[[Graphics]]**:
+* **[[Input Handling]]**:
+* **[[File I/O]]**:
+* **[[Maps & TiledMap Support]]**:
+* **[[Maths]]**:
+* **[[Networking]]**:
+* **[[Scene2D Scene Graph]]**:
+* **[[Utils]]**:
+* **[[Miscellaneous]]**:
