@@ -8,19 +8,14 @@ Whether you are a beginner building your first scene or an experienced developer
 ## 🚀 Getting Started
 
 If you are new here, we recommend following these steps in order:
-1. **[[Prerequisites]]**: Install required dependencies, compilers, or SDKs.
-2. **[[Installation]]**: Add the framework to your project environment.
-3. **[[Your First Game]]**: A step-by-step tutorial to render a window and move a sprite.
+1. **[[Setting Up A Project]]**
+3. **[[A Simple Game]]**
+3. **[[Extending The Simple Game]]**
+4. **[[Tutorials]]**
 
-## 🧠 Core Architecture
+## 🧠 Developers Guide
 
-Understand how the engine handles data and execution loops:
-* **[[The Game Loop]]**: Initialization, updates, fixed time-steps, and rendering phases.
-* **[[Entity Component System]]**: How entities, components, and systems interact.
-* **[[Scene Management]]**: Loading, unloading, and transitioning between game states.
-
-## 🛠 Features & Modules
-
+* **[[The Application Framework]]**
 * **[[Asset Management]]**:
 * **[[Audio]]**:
 * **[[Collections]]**:
