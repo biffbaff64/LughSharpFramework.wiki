@@ -8,7 +8,7 @@ Whether you are a beginner building your first scene or an experienced developer
 ## 🚀 Getting Started
 
 If you are new here, we recommend following these steps in order:
-1. **[[(Setting Up A Project)]]**
+1. **[[Setting Up A Project]]**
 3. **[[A Simple Game]]**
 3. **[[Extending The Simple Game]]**
 4. **[[Tutorials]]**
