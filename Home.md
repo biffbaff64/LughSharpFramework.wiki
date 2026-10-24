@@ -1,3 +1,4 @@
+![alt](https://github.com/biffbaff64/LughSharpFramework/blob/master/Documents/LughLogoLarge.png)
 # Welcome to the LughSharpFramework Wiki
 
 An open-source, lightweight C# game development framework designed for rapid prototyping and modular game architecture. 
