@@ -16,7 +16,7 @@ If you are new here, we recommend following these steps in order:
 ## 🧠 Developers Guide
 
 * **[[The Application Framework]]**
-    * **[The life-cycle]**(the-life-cycle)
+    * **[The Life Cycle]**(the-life-cycle)
 * **[[Asset Management]]**:
 * **[[Audio]]**:
 * **[[Collections]]**:
