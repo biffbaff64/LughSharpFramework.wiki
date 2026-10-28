@@ -19,6 +19,6 @@
 * **[[Maps & TiledMap Support]]**:
 * **[[Maths]]**:
 * **[[Networking]]**:
-* **[[Scene2D Scene Graph]]**:
+* **[[Scene2D UI]]**:
 * **[[Utils]]**:
 * **[[Miscellaneous]]**:
