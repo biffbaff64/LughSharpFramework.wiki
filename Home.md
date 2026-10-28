@@ -27,7 +27,7 @@ If you are new here, we recommend following these steps in order:
 * **[[Maps & TiledMap Support]]**:
 * **[[Maths]]**:
 * **[[Networking]]**:
-* **[[Scene2D Scene Graph]]**:
+* **[[Scene2D UI]]**:
 * **[[Utils]]**:
 * **[[Miscellaneous]]**:
  
