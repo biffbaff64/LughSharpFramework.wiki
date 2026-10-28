@@ -1,3 +1,5 @@
+**[[Home]]**
+
 ## 🚀 Getting Started
 
 1. **[[Setting Up A Project]]**
