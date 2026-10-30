@@ -12,10 +12,10 @@
 * **[[The Application Framework]]**
     * **[[Application Adapter]]**
     * **[[Engine]]**
-    * **[[IApplication]]**
-    * **[[IApplicationListener]]**
-    * **[[ILifecycleListener]]**
-    * **[[IScreen]]**
+    * **[[Application Interface]]**
+    * **[[ApplicationListener Interface]]**
+    * **[[LifecycleListener Interface]]**
+    * **[[Screen Interface]]**
     * **[[LughGame]]**
     * **[[ScreenAdapter]]**
 * **[[Asset Management]]**:
